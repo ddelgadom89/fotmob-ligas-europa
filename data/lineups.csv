@@ -35309,3 +35309,619 @@ match_id,team_id,team,formation,player_id,player,position_id,minutes,league,date
 5794010,9860.0,Heart of Midlothian,4-4-2,1071400.0,Joshua McPake,78.0,62.0,scotland,2026-12-20
 5794010,9860.0,Heart of Midlothian,4-4-2,1635729.0,Pierre Landry Kaboré,104.0,62.0,scotland,2026-12-20
 5794010,9860.0,Heart of Midlothian,4-4-2,1363019.0,Cláudio Braga,106.0,90.0,scotland,2026-12-20
+5811846,8342.0,Club Brugge,4-3-3,41618.0,Yann Sommer,11.0,90.0,belgium,2026-12-26
+5811846,8342.0,Club Brugge,4-3-3,1227590.0,Kyriani Sabbe,32.0,90.0,belgium,2026-12-26
+5811846,8342.0,Club Brugge,4-3-3,1232253.0,Lee Han-Beom,34.0,90.0,belgium,2026-12-26
+5811846,8342.0,Club Brugge,4-3-3,445873.0,Brandon Mechele,36.0,90.0,belgium,2026-12-26
+5811846,8342.0,Club Brugge,4-3-3,1489449.0,Joaquin Seys,38.0,90.0,belgium,2026-12-26
+5811846,8342.0,Club Brugge,4-3-3,1612843.0,Cheveyo Tsawa,73.0,75.0,belgium,2026-12-26
+5811846,8342.0,Club Brugge,4-3-3,1206287.0,Freddie Potts,75.0,90.0,belgium,2026-12-26
+5811846,8342.0,Club Brugge,4-3-3,203666.0,Hans Vanaken,77.0,90.0,belgium,2026-12-26
+5811846,8342.0,Club Brugge,4-3-3,1186529.0,Carlos Forbs,103.0,90.0,belgium,2026-12-26
+5811846,8342.0,Club Brugge,4-3-3,1334552.0,Nicolò Tresoldi,105.0,90.0,belgium,2026-12-26
+5811846,8342.0,Club Brugge,4-3-3,1690093.0,Jan Virgili,107.0,75.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,1280201.0,Mohamed Koné,11.0,90.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,820792.0,Kévin Van Den Kerkhof,32.0,90.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,956576.0,Aiham Ousou,34.0,90.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,1406567.0,Cheick Keita,36.0,90.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,1442496.0,Triston Rowe,38.0,90.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,1624100.0,Amine Boukamir,64.0,78.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,1783815.0,Yassine Khalifi,66.0,90.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,562906.0,Patrick Pflücke,83.0,69.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,1281232.0,Jakob Napoleon Romsaas,85.0,78.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,1406676.0,Freddy Mbemba,87.0,90.0,belgium,2026-12-26
+5811846,9986.0,Sporting Charleroi,4-2-3-1,846963.0,Aurélien Scheidler,115.0,89.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,750025.0,Marko Ilić,11.0,90.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,1735836.0,Mohamed Fofana,32.0,90.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,1559204.0,Axel Drouhin,34.0,90.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,1417570.0,James Ndjeungoue,36.0,90.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,1536055.0,Matthew Anderson,38.0,90.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,1129082.0,Jamie Roche,64.0,90.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,208929.0,Brecht Dejaeghere,66.0,79.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,1232227.0,Lenn De Smet,83.0,69.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,2173251.0,Anthony Philips,85.0,69.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,1423125.0,Ken Masui,87.0,86.0,belgium,2026-12-26
+5811849,8571.0,Kortrijk,4-2-3-1,1670600.0,Sixtus Ogbuehi,115.0,90.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,1291293.0,Yann Lienard,11.0,90.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,1075033.0,Gary Magnée,32.0,86.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,1575238.0,Yago Lincoln,34.0,90.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,1640208.0,Emmanuel Kakou,36.0,90.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,1508706.0,Geoffrey Kondo,38.0,90.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,933069.0,Luke Le Roux,64.0,90.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,232299.0,Hannes van der Bruggen,66.0,27.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,1284404.0,Babatunde Akinsola,83.0,90.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,1605702.0,Abdoul Ouattara,85.0,66.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,1486535.0,Charles Herrmann,87.0,66.0,belgium,2026-12-26
+5811849,9984.0,Cercle Brugge,4-2-3-1,1393483.0,Steve Ngoura,115.0,86.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,1192954.0,Dani van den Heuvel,11.0,90.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,1189794.0,Jamie Lawrence,33.0,90.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,202471.0,Noë Dussenne,35.0,90.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,1270037.0,Roggerio Nyakossi,37.0,85.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,1083082.0,Óscar Gil,72.0,90.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,1188386.0,Wouter George,74.0,90.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,294252.0,Birger Verstraete,76.0,72.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,1644338.0,Davis Opoku,78.0,90.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,1453194.0,Emmanuel Addai,103.0,73.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,1054789.0,Shin Yamada,105.0,57.0,belgium,2026-12-26
+5811851,1773.0,OH Leuven,3-4-3,951973.0,William Balikwisha,107.0,85.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,1183740.0,Andreas Jungdal,11.0,90.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,1791395.0,Lucas Mbamba,32.0,90.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,1117306.0,Botond Balogh,34.0,90.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,1529147.0,Reno Münz,36.0,90.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,1307394.0,Fabio Ferraro,38.0,90.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,776258.0,Doğucan Haspolat,64.0,62.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,1387200.0,Ibrahim Fofana,66.0,90.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,1113700.0,Cameron Congreve,83.0,90.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,1308624.0,Isa Sakamoto,85.0,85.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,1611437.0,Shunsuke Saito,87.0,85.0,belgium,2026-12-26
+5811851,10001.0,Westerlo,4-2-3-1,1292100.0,Norman Bassette,115.0,90.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,787458.0,Marcos Peano,11.0,90.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,1325098.0,Mehdi Boukamir,33.0,90.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,1320866.0,Yllan Okou,35.0,90.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,1785914.0,Djibril Lamego,37.0,90.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,1072860.0,Shaquil Delos,72.0,84.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,1514645.0,Marius Courcoul,74.0,90.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,1035202.0,Ismaila Coulibaly,76.0,70.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,1697455.0,Nolan Gillot,78.0,78.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,1251656.0,Zsombor Gruber,103.0,70.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,1797624.0,Léandro Rousseau,105.0,70.0,belgium,2026-12-26
+5811852,1218969.0,RAAL La Louvière,3-4-3,1411367.0,Mustapha Isah,107.0,90.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,1229804.0,Johannes Schenk,11.0,90.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,291929.0,Laurent Jans,32.0,63.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,970288.0,Viktor Boone,34.0,84.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,1222405.0,Stephane Keller,36.0,90.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,769962.0,Christophe Janssens,38.0,90.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,67890.0,Christian Brüls,73.0,76.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,992053.0,Sieben Dewaele,75.0,90.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,560413.0,Arno Verschueren,77.0,90.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,1276291.0,Chris Lokesa,103.0,90.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,1711399.0,Elohim Kaboré,105.0,76.0,belgium,2026-12-26
+5811852,8475.0,SK Beveren,4-3-3,1180784.0,Jearl Margaritha,107.0,84.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,1257080.0,Matthieu Epolo,11.0,90.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,1077976.0,Henry Lawrence,32.0,81.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,1047662.0,Ibe Hautekiet,34.0,90.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,800587.0,Dimitri Lavalée,36.0,90.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,1257304.0,Gustav Mortensen,38.0,85.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,1384426.0,Ryan Fosso,64.0,85.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,1669437.0,Rayan Touzghar,66.0,90.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,1391768.0,Salieu Drammeh,83.0,90.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,352898.0,Casper Nielsen,85.0,76.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,1336018.0,Adnane Abid,87.0,90.0,belgium,2026-12-26
+5811853,9985.0,Standard Liège,4-2-3-1,1700518.0,Bernard Nguene,115.0,81.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,695405.0,Hervé Koffi,11.0,90.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,768266.0,Ross Sykes,33.0,90.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,1670317.0,Massiré Sylla,35.0,90.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,1395201.0,Ondřej Kričfaluši,37.0,90.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,1178319.0,Louis Patris,62.0,90.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,972406.0,Adem Zorgane,64.0,90.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,1417095.0,Kamiel van de Perre,66.0,90.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,1307981.0,Guilherme Smith,68.0,71.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,1471333.0,Relebohile Mofokeng,84.0,71.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,1338361.0,Besfort Zeneli,86.0,82.0,belgium,2026-12-26
+5811853,7978.0,Union St.Gilloise,3-4-2-1,1421270.0,Kevin Rodríguez,105.0,82.0,belgium,2026-12-26
+5811845,8635.0,Anderlecht,4-4-2,208699.0,Colin Coosemans,11.0,90.0,belgium,2026-12-27
+5811845,8635.0,Anderlecht,4-4-2,1693008.0,Ali Maamar,32.0,89.0,belgium,2026-12-27
+5811845,8635.0,Anderlecht,4-4-2,1712064.0,Kaïs Barry,34.0,90.0,belgium,2026-12-27
+5811845,8635.0,Anderlecht,4-4-2,708457.0,Léo Pétrot,36.0,90.0,belgium,2026-12-27
+5811845,8635.0,Anderlecht,4-4-2,281857.0,Ludwig Augustinsson,38.0,90.0,belgium,2026-12-27
+5811845,8635.0,Anderlecht,4-4-2,1412656.0,Lukás Ambros,72.0,46.0,belgium,2026-12-27
+5811845,8635.0,Anderlecht,4-4-2,1219672.0,Mario Stroeykens,74.0,90.0,belgium,2026-12-27
+5811845,8635.0,Anderlecht,4-4-2,1184468.0,Thelo Aasgaard,76.0,89.0,belgium,2026-12-27
+5811845,8635.0,Anderlecht,4-4-2,1255785.0,Marten Winkler,78.0,74.0,belgium,2026-12-27
+5811845,8635.0,Anderlecht,4-4-2,1480699.0,Mihajlo Cvetković,104.0,80.0,belgium,2026-12-27
+5811845,8635.0,Anderlecht,4-4-2,1073421.0,Adriano Bertaccini,106.0,90.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,1155621.0,Leo Kokubo,11.0,90.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,1134461.0,Taiga Hata,32.0,62.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,523731.0,Shogo Taniguchi,34.0,81.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,308469.0,Visar Musliu,36.0,90.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,816397.0,Joedrick Pupe,38.0,90.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,1381856.0,Nelson Ishiwatari,64.0,90.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,764779.0,Abdoulaye Sissako,66.0,90.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,1049799.0,Nathanaël Mbuku,83.0,81.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,1717127.0,Shion Shinkawa,85.0,90.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,1515636.0,Kaito Matsuzawa,87.0,67.0,belgium,2026-12-27
+5811845,9997.0,St.Truiden,4-2-3-1,1307959.0,Ilias Sebaoui,115.0,90.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,1092104.0,Tobe Leysen,11.0,90.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,1437365.0,Kevin Amaro,32.0,90.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,1390101.0,Matte Smets,34.0,90.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,1405862.0,Josue Kongolo,36.0,90.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,500932.0,Joris Kayembe Ditu,38.0,86.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,1415104.0,Benjamin Tahirović,64.0,86.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,659493.0,Bryan Heynen,66.0,90.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,604044.0,Junya Ito,83.0,90.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,768505.0,Daan Heymans,85.0,75.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,1233852.0,Ayumu Yokoyama,87.0,75.0,belgium,2026-12-27
+5811847,9987.0,Genk,4-2-3-1,1463600.0,Aaron Bibout,115.0,90.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,1535449.0,Matthias Pieklak,11.0,90.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,1366621.0,Jason van Duiven,32.0,90.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,873012.0,Timothy Eyoma,34.0,78.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,638099.0,Dries Wouters,36.0,90.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,1340413.0,Tristan Gooijer,38.0,90.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,248151.0,Joey Pelupessy,64.0,90.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,449233.0,Nicolas Rommens,66.0,46.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,538531.0,Lucas Schoofs,83.0,90.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,1355509.0,Sverre Halseth Nypan,85.0,90.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,1406702.0,Stredair Appuah,87.0,88.0,belgium,2026-12-27
+5811847,6702.0,Lommel,4-2-3-1,1665407.0,Don-Angelo Konadu,115.0,90.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,245599.0,Davy Roef,11.0,90.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,1169695.0,Matisse Samoise,33.0,88.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,1176726.0,Maksim Paskotši,35.0,90.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,768432.0,Siebe van der Heyden,37.0,90.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,1666324.0,Hyllarion Goore,62.0,77.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,604396.0,Leonardo Lopes,64.0,90.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,1280741.0,Mathias Delorge,66.0,77.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,1185329.0,Tiago Araújo,68.0,88.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,1396340.0,Aimé Omgba,84.0,90.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,1355206.0,Momodou Sonko,86.0,90.0,belgium,2026-12-27
+5811848,9991.0,Gent,3-4-2-1,1676100.0,Josué Vergara,105.0,66.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,1134460.0,Taishi Brandon Nozawa,11.0,90.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,1676874.0,Semm Renders,33.0,90.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,1437306.0,Yuto Tsunashima,35.0,90.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,1695867.0,Álvaro Cortés,37.0,90.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,2131031.0,Carlos Mejia,51.0,90.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,2488888.0,Aaron Ibrahim,59.0,70.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,1106599.0,Thibo Somers,72.0,70.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,1402347.0,Mauricio Benítez,74.0,70.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,1783428.0,Bahmed Deuff,76.0,90.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,1842901.0,Xander Dierckx,78.0,60.0,belgium,2026-12-27
+5811848,9988.0,Royal Antwerp,5-4-1,2131033.0,Luis Narh,115.0,83.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,836791.0,Ortwin de Wolf,11.0,90.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,1451226.0,Thérence Koudou,32.0,90.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,1199227.0,Luc Marijnissen,34.0,90.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,1452730.0,Gora Diouf,36.0,90.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,1300670.0,José Marsà,38.0,90.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,282012.0,Dennis Praet,64.0,70.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,883719.0,Fredrik Hammar,66.0,90.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,1402538.0,Simion Michez,83.0,90.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,1319661.0,Dikeni Salifou,85.0,90.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,1199124.0,Myron van Brederode,87.0,90.0,belgium,2026-12-27
+5811850,8203.0,KV Mechelen,4-2-3-1,2130776.0,Malcolm Lohunanu-Mbasi,115.0,90.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,1034773.0,Brent Gabriël,11.0,90.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,1785676.0,Youssoupha Mbodji,32.0,90.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,659995.0,Laurent Lemoine,34.0,90.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,861215.0,Jakob Kiilerich Rask,36.0,90.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,1595635.0,Yannick Cappelle,38.0,59.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,1334818.0,Enrique Lofolomo,64.0,90.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,1417102.0,Thomas Claes,66.0,74.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,1078258.0,Marley Aké,83.0,82.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,1282622.0,Tobias Hedl,85.0,82.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,848573.0,Ousseynou Niang,87.0,59.0,belgium,2026-12-27
+5811850,10000.0,Zulte Waregem,4-2-3-1,1267276.0,Anosike Ementa,115.0,90.0,belgium,2026-12-27
+5943312,8638.0,Olympiacos,4-1-4-1,276729.0,Stefan Ortega,11.0,90.0,greece,2026-12-23
+5943312,8638.0,Olympiacos,4-1-4-1,530197.0,Manolis Saliakas,32.0,87.0,greece,2026-12-23
+5943312,8638.0,Olympiacos,4-1-4-1,719055.0,Panagiotis Retsos,34.0,90.0,greece,2026-12-23
+5943312,8638.0,Olympiacos,4-1-4-1,1050165.0,Lorenzo Pirola,36.0,90.0,greece,2026-12-23
+5943312,8638.0,Olympiacos,4-1-4-1,951976.0,Nair Tiknizyan,38.0,72.0,greece,2026-12-23
+5943312,8638.0,Olympiacos,4-1-4-1,1131349.0,Santiago Hezze,65.0,90.0,greece,2026-12-23
+5943312,8638.0,Olympiacos,4-1-4-1,1114798.0,Jota Silva,82.0,87.0,greece,2026-12-23
+5943312,8638.0,Olympiacos,4-1-4-1,201704.0,Remo Freuler,84.0,90.0,greece,2026-12-23
+5943312,8638.0,Olympiacos,4-1-4-1,1395482.0,Gustavo Sá,86.0,90.0,greece,2026-12-23
+5943312,8638.0,Olympiacos,4-1-4-1,209430.0,Konstantinos Fortounis,88.0,11.0,greece,2026-12-23
+5943312,8638.0,Olympiacos,4-1-4-1,643690.0,Roman Yaremchuk,115.0,73.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,403049.0,Thomas Strakosha,11.0,90.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,949866.0,Lazaros Rota,32.0,90.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,637737.0,Harold Moukoudi,34.0,90.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,1285815.0,Filipe Relvas,36.0,90.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,1015750.0,Stavros Pilios,38.0,90.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,725695.0,Aboubakary Koïta,72.0,82.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,574844.0,Răzvan Marin,74.0,90.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,1197823.0,Milán Vitális,76.0,74.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,448859.0,Mijat Gaćinović,78.0,65.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,1106943.0,Zine,104.0,81.0,greece,2026-12-23
+5943312,8563.0,AEK Athens,4-4-2,463291.0,Luka Jović,106.0,90.0,greece,2026-12-23
+5837019,8559.0,Bolton Wanderers,4-2-3-1,939390.0,Gavin Bazunu,11.0,90.0,championship,2026-12-26
+5837019,8559.0,Bolton Wanderers,4-2-3-1,860282.0,Eoin Toal,32.0,77.0,championship,2026-12-26
+5837019,8559.0,Bolton Wanderers,4-2-3-1,1127293.0,Chris Forino-Joseph,34.0,90.0,championship,2026-12-26
+5837019,8559.0,Bolton Wanderers,4-2-3-1,1089592.0,Lewis Brunt,36.0,90.0,championship,2026-12-26
+5837019,8559.0,Bolton Wanderers,4-2-3-1,1194102.0,Max Conway,38.0,90.0,championship,2026-12-26
+5837019,8559.0,Bolton Wanderers,4-2-3-1,1096398.0,Xavier Simons,64.0,77.0,championship,2026-12-26
+5837019,8559.0,Bolton Wanderers,4-2-3-1,489335.0,Josh Sheehan,66.0,90.0,championship,2026-12-26
+5837019,8559.0,Bolton Wanderers,4-2-3-1,1203619.0,Luca Stephenson,83.0,90.0,championship,2026-12-26
+5837019,8559.0,Bolton Wanderers,4-2-3-1,955974.0,Rúben Rodrigues,85.0,90.0,championship,2026-12-26
+5837019,8559.0,Bolton Wanderers,4-2-3-1,1368061.0,Samuel Iling-Junior,87.0,90.0,championship,2026-12-26
+5837019,8559.0,Bolton Wanderers,4-2-3-1,584825.0,Ryan Hardie,115.0,83.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,1307639.0,Max Weiß,11.0,90.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,1414691.0,Max Alleyne,33.0,82.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,793820.0,Anel Ahmedhodžić,35.0,90.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,768331.0,Igor Julio,37.0,90.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,484878.0,Connor Roberts,72.0,90.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,623716.0,Josh Cullen,74.0,90.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,1335102.0,Ugo Raghouber,76.0,62.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,1060617.0,Oliver Sonne,78.0,90.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,1077915.0,Largie Ramazani,103.0,90.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,286119.0,Jamie Vardy,105.0,62.0,championship,2026-12-26
+5837019,8191.0,Burnley,3-4-3,1327789.0,Jaydon Banel,107.0,90.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,401932.0,Adam Davies,11.0,90.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,873018.0,Japhet Tanganga,33.0,90.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,914399.0,Liam Kitching,35.0,90.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,914132.0,Rhys Norrington-Davies,37.0,90.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,728123.0,Hamza Choudhury,51.0,90.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,877697.0,Harrison Burrows,59.0,85.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,820581.0,Ben Brereton,73.0,90.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,1344572.0,Ollie Arblaster,75.0,90.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,1420818.0,Sydie Peck,77.0,90.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,302241.0,Patrick Bamford,104.0,90.0,championship,2026-12-26
+5837026,8657.0,Sheffield United,5-3-2,154280.0,Jordan Ayew,106.0,90.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,1360352.0,Radek Vítek,11.0,90.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,716852.0,Callum Brittain,32.0,90.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,1290962.0,Ashley Phillips,34.0,90.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,1218243.0,Adilson Malanda,36.0,90.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,917628.0,Neto Borges,38.0,90.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,1136096.0,Sebastian Berhalter,64.0,82.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,1136097.0,Aidan Morris,66.0,90.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,1254170.0,Amario Cozier-Duberry,83.0,90.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,1127480.0,Tommy Conway,85.0,90.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,1298925.0,Jeremy Sarmiento,87.0,63.0,championship,2026-12-26
+5837026,8549.0,Middlesbrough,4-2-3-1,1226849.0,Leo Castledine,115.0,63.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,807752.0,Aynsley Pears,11.0,90.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,1329523.0,Matty Litherland,32.0,69.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,1133564.0,Hayden Carter,34.0,90.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,864266.0,Sean McLoughlin,36.0,90.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,827247.0,Harry Pickering,38.0,82.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,185326.0,Sam Morsy,64.0,82.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,1662406.0,Moussa Baradji,66.0,90.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,1195742.0,Jayden Fevrier,83.0,69.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,789593.0,Todd Cantwell,85.0,90.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,823592.0,Oladapo Afolayan,87.0,58.0,championship,2026-12-26
+5837018,8655.0,Blackburn Rovers,4-2-3-1,988074.0,Yuki Ohashi,115.0,90.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,1431281.0,James Beadle,11.0,90.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,618718.0,Bright Osayi-Samuel,32.0,90.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,877701.0,Christoph Klarer,34.0,90.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,664826.0,Dael Fry,36.0,90.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,877690.0,Alexander Cochrane,38.0,90.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,648393.0,Tomoki Iwata,64.0,90.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,1433032.0,Jhon Solís,66.0,57.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,1229177.0,Carlos Vicente,83.0,90.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,1113816.0,Jay Stansfield,85.0,57.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,932308.0,Liam Millar,87.0,75.0,championship,2026-12-26
+5837018,8658.0,Birmingham City,4-2-3-1,1311533.0,August Priske,115.0,75.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,623366.0,Nathan Trott,11.0,90.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,1405022.0,Joel Colwill,32.0,81.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,556952.0,Krystian Bielik,34.0,90.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,1130978.0,Joel Bagan,36.0,90.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,1355539.0,Calum Scanlon,38.0,90.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,750845.0,David Turnbull,65.0,66.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,1533543.0,Cian Ashford,82.0,81.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,1227324.0,Rubin Colwill,84.0,90.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,1196750.0,Jack Moylan,86.0,90.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,674498.0,Chris Willock,88.0,67.0,championship,2026-12-26
+5837020,8344.0,Cardiff City,4-1-4-1,1183360.0,Yousef Salech,115.0,90.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,937535.0,Lukas Bornhøft Jensen,11.0,90.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,198265.0,Ryan Leonard,32.0,61.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,1130766.0,Tristan Crama,34.0,90.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,568577.0,Jake Cooper,36.0,90.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,759589.0,Jordi Osei-Tutu,38.0,90.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,1249605.0,Jenson Metcalfe,64.0,90.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,688991.0,Casper de Norre,66.0,82.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,552569.0,Mark Sykes,83.0,73.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,1215608.0,Mathis Servais,85.0,61.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,1203447.0,Camiel Neghli,87.0,90.0,championship,2026-12-26
+5837020,10004.0,Millwall,4-2-3-1,1234653.0,Taïryk Arconte,115.0,73.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,961994.0,Arthur Okonkwo,11.0,90.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,962012.0,Kayne Ramsay,32.0,90.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,447418.0,Lloyd Jones,34.0,90.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,1096692.0,Billy Koumetio,36.0,90.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,876196.0,Joshua Edwards,38.0,80.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,770256.0,Conor Coventry,64.0,90.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,789547.0,Joe Rankin-Costello,66.0,80.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,1338978.0,Tyreece Campbell,83.0,84.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,1081081.0,Sonny Carey,85.0,90.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,586467.0,Karlan Grant,87.0,90.0,championship,2026-12-26
+5837021,8451.0,Charlton Athletic,4-2-3-1,184367.0,Matt Godden,115.0,84.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,949321.0,Daniel Peretz,11.0,90.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,803343.0,Mads Roerslev,32.0,81.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,215387.0,Jack Stephens,34.0,90.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,900523.0,Keven Schlotterbeck,36.0,90.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,435513.0,Ryan Manning,38.0,90.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,1310115.0,Cameron Bragg,64.0,61.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,1328857.0,Caspar Jander,66.0,90.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,1098752.0,Lewis Dobbin,83.0,81.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,883079.0,Finn Azaz,85.0,90.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,1202769.0,Léo Scienza,87.0,89.0,championship,2026-12-26
+5837021,8466.0,Southampton,4-2-3-1,544312.0,Cyle Larin,115.0,90.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,962062.0,George Wickens,11.0,90.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,1098817.0,Daniel Oyegoke,32.0,66.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,877647.0,Thomas Hamer,34.0,90.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,245300.0,Sonny Bradley,36.0,90.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,261801.0,Adam Reach,38.0,90.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,1232216.0,Ivan Varfolomeev,64.0,85.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,1377221.0,Andrei Coubiș,66.0,90.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,866650.0,Reeco Hackett,83.0,74.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,877581.0,Ben House,85.0,90.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,1089873.0,Dom Jefferies,87.0,66.0,championship,2026-12-26
+5837022,8430.0,Lincoln City,4-2-3-1,1223119.0,Freddie Draper,115.0,66.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,496732.0,Max O'Leary,11.0,90.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,1047586.0,George Campbell,32.0,90.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,819762.0,Chris Mepham,34.0,90.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,948567.0,Nathaniel Phillips,36.0,90.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,748856.0,Callum Styles,38.0,90.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,1609064.0,Rabby Nzingoula,64.0,90.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,789574.0,Jayson Molumby,66.0,90.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,1360349.0,Harry Whitwell,83.0,90.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,632885.0,Felix Horn Myhre,85.0,90.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,1214556.0,Tammer Bany,87.0,63.0,championship,2026-12-26
+5837022,8659.0,West Bromwich Albion,4-2-3-1,1296772.0,Jimmy-Jay Morgan,115.0,78.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,658770.0,Nicolas Schmid,11.0,46.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,1367703.0,Terry Devlin,32.0,90.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,1562733.0,Madiodio Dia,34.0,90.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,582414.0,Regan Poole,36.0,90.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,1086713.0,Zak Swanson,38.0,90.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,1177437.0,Rocco Shein,64.0,90.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,1280355.0,Iyad Mohamed,66.0,66.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,1136450.0,Abu Kamara,83.0,90.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,932610.0,Odin Bailey,85.0,66.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,838174.0,Tyrese Shade,87.0,90.0,championship,2026-12-26
+5837023,8462.0,Portsmouth,4-2-3-1,1459970.0,Eoin Kenny,115.0,74.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,793041.0,Federico Ravaglia,11.0,90.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,1235431.0,Kévin Keben,33.0,84.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,968936.0,Matthew Pollock,35.0,90.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,1712223.0,Branimir Mlačić,37.0,90.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,1080917.0,Omar Traoré,51.0,71.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,909803.0,Edo Kayembe,59.0,90.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,1308892.0,Iker Bravo,72.0,90.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,1212866.0,Edoardo Bove,74.0,90.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,1076138.0,Hector Kyprianou,76.0,90.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,1394402.0,Rocco Vata,78.0,62.0,championship,2026-12-26
+5837023,9817.0,Watford,5-4-1,866517.0,Myron Boadu,115.0,71.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,231596.0,Lee Nicholls,11.0,90.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,1190030.0,Odel Offiah,33.0,90.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,872974.0,Lewis Gibson,35.0,90.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,212304.0,Andrew Hughes,37.0,46.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,1254762.0,Stanley Mills,62.0,85.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,363345.0,Brad Potts,64.0,63.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,662728.0,Jordan Thompson,66.0,90.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,1195277.0,Thierry Small,68.0,90.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,1178263.0,Alfie Devine,84.0,90.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,1137404.0,Andrew Moran,86.0,90.0,championship,2026-12-26
+5837024,8411.0,Preston North End,3-4-2-1,904710.0,Delano Burgzorg,105.0,63.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,1014602.0,Jacob Widell Zetterström,11.0,90.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,1070973.0,Dion Sanderson,33.0,90.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,174325.0,Shane Duffy,35.0,90.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,202181.0,Jack Robinson,37.0,90.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,629924.0,Ryan Nyambe,72.0,90.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,1273294.0,Oscar Fraulo,74.0,90.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,488624.0,Alex Mowatt,76.0,90.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,611489.0,Ryan Hedges,78.0,46.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,491827.0,Sammie Szmodics,103.0,87.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,574841.0,Lars-Jørgen Salvesen,105.0,62.0,championship,2026-12-26
+5837024,10170.0,Derby County,3-4-3,841150.0,Rhian Brewster,107.0,62.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,1420144.0,Pierce Charles,11.0,90.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,1603284.0,Kealey Adamson,32.0,90.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,1420934.0,Liam Morrison,34.0,90.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,1121314.0,Ronnie Edwards,36.0,90.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,955139.0,Tariq Lamptey,38.0,81.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,1180500.0,Harvey Vale,72.0,63.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,917830.0,Nicolas Madsen,74.0,90.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,604783.0,Glen Kamara,76.0,90.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,712737.0,Paul Smyth,78.0,63.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,968935.0,Rumarn Burrell,104.0,76.0,championship,2026-12-26
+5837025,10172.0,Queens Park Rangers,4-4-2,676504.0,Ilias Chair,106.0,76.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,759811.0,Bradley Collins,11.0,90.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,1077922.0,George Tanner,32.0,90.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,1231794.0,Noah Eile,34.0,90.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,10879.0,Luke McNally,36.0,90.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,1413851.0,Lisav Naif Eissat,38.0,90.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,978170.0,Tomi Horvat,72.0,67.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,1218557.0,Gibson Yah,74.0,73.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,605260.0,Joe Williams,76.0,90.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,287892.0,Jed Wallace,78.0,67.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,1254208.0,Dominic Ballard,104.0,73.0,championship,2026-12-26
+5837025,8427.0,Bristol City,4-4-2,1051415.0,Jason Knight,106.0,89.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,546252.0,Viktor Johansson,11.0,90.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,798603.0,Ben Wilmot,33.0,90.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,1276045.0,Bosun Lawal,35.0,90.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,1410414.0,Luke Graham,37.0,90.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,770267.0,Ben Johnson,72.0,80.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,1171013.0,Jack McGlynn,74.0,90.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,1077926.0,Ethan Galbraith,76.0,90.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,1617160.0,Luca Bombino,78.0,70.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,1183512.0,Million Manhoef,103.0,90.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,750033.0,George Hirst,105.0,80.0,championship,2026-12-26
+5837027,10194.0,Stoke City,3-4-3,1336751.0,Justin Devenny,107.0,90.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,968912.0,Anthony Patterson,11.0,90.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,1112701.0,Max Cleworth,33.0,46.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,716687.0,Joe Worrall,35.0,90.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,1207954.0,Callum Doyle,37.0,90.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,1099974.0,Issa Kaboré,51.0,90.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,1327156.0,Jacques Ekomié,59.0,90.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,660170.0,George Dobson,73.0,83.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,600812.0,Ben Whiteman,75.0,90.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,1124212.0,George Thomason,77.0,90.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,760329.0,Nathan Broadhead,104.0,75.0,championship,2026-12-26
+5837027,9841.0,Wrexham,5-3-2,469202.0,Kieffer Moore,106.0,90.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,967941.0,Mads Hermansen,11.0,90.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,1675640.0,Airidas Golambeckis,32.0,76.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,719219.0,Konstantinos Mavropanos,34.0,90.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,1053838.0,Morato,36.0,90.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,1315319.0,Oliver Scarles,38.0,90.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,1385894.0,Soungoutou Magassa,64.0,90.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,524437.0,Tomás Souček,66.0,68.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,1529880.0,Joshua Ajala,83.0,56.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,1463282.0,Divine Mukasa,85.0,90.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,1227326.0,Pablo,87.0,76.0,championship,2026-12-26
+5837028,8654.0,West Ham United,4-2-3-1,823658.0,Valentín Castellanos,115.0,76.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,862590.0,Daniel Grimshaw,11.0,90.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,564794.0,Jack Stacey,32.0,90.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,798641.0,Harry Darling,34.0,90.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,1223132.0,José Córdoba,36.0,90.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,1081241.0,Benjamin Chrisene,38.0,90.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,1460176.0,Jacob Wright,64.0,90.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,748456.0,Sam Field,66.0,90.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,1396784.0,Andre Brooks,83.0,77.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,886150.0,Edmond-Paris Maghoma,85.0,68.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,1033114.0,Anthony Musaba,87.0,90.0,championship,2026-12-26
+5837028,9850.0,Norwich City,4-2-3-1,1286796.0,Jovon Makama,115.0,46.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,416175.0,José Sá,11.0,90.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,191869.0,Kieran Trippier,32.0,90.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,1200657.0,Yerson Mosquera,34.0,90.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,1013277.0,Toti Gomes,36.0,90.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,1116391.0,Hugo Bueno,38.0,90.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,940442.0,Tommy Doyle,64.0,85.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,1174296.0,André,66.0,90.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,1609213.0,Mateus Mané,83.0,90.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,1573122.0,Fer López,85.0,71.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,1192166.0,Rodrigo Gomes,87.0,80.0,championship,2026-12-26
+5837029,8602.0,Wolverhampton Wanderers,4-2-3-1,519835.0,Adam Armstrong,115.0,85.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,501380.0,Lawrence Vigouroux,11.0,90.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,1536401.0,Filip Lissah,32.0,90.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,948555.0,Ben Cabango,34.0,90.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,1052686.0,Stephen Welsh,36.0,90.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,722741.0,Josh Tymon,38.0,80.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,1053736.0,Elijah Just,64.0,80.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,816223.0,Stephen Eustaquio,66.0,67.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,1683874.0,Joseph Opoku,83.0,90.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,1351566.0,Melker Widell,85.0,90.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,1107283.0,Eom Ji-Sung,87.0,90.0,championship,2026-12-26
+5837029,10003.0,Swansea City,4-2-3-1,776159.0,Ross Stewart,115.0,90.0,championship,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,280287.0,Sam Johnstone,11.0,90.0,scotland,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,668422.0,Anthony Ralston,32.0,71.0,scotland,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,643589.0,Cameron Carter-Vickers,34.0,90.0,scotland,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,782705.0,Liam Scales,36.0,90.0,scotland,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,582499.0,Kieran Tierney,38.0,90.0,scotland,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,196386.0,Alex Oxlade-Chamberlain,64.0,90.0,scotland,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,1643772.0,Joël van den Berg,66.0,71.0,scotland,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,1232560.0,Hyun-Jun Yang,83.0,90.0,scotland,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,866570.0,Luke McCowan,85.0,64.0,scotland,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,820707.0,Jota,87.0,64.0,scotland,2026-12-26
+5794012,9925.0,Celtic,4-2-3-1,1576597.0,Camilo Durán,115.0,90.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,1272118.0,Alex Paulsen,11.0,90.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,1409555.0,Jake Girdwood-Reich,32.0,90.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,171708.0,Paul McGinn,34.0,90.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,1199118.0,Martin Moormann,36.0,90.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,963949.0,Emmanuel Longelo,38.0,76.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,1426936.0,Oscar Priestman,64.0,90.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,940801.0,Lukas Fadinger,66.0,90.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,1130768.0,Tom Sparrow,83.0,90.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,1284069.0,Alex Lowry,85.0,64.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,662834.0,Regan Charles-Cook,87.0,76.0,scotland,2026-12-26
+5794012,9927.0,Motherwell,4-2-3-1,863148.0,Callum Hendry,115.0,59.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,1415372.0,Owen Goodman,11.0,90.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,966016.0,Ryan Astley,33.0,76.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,480791.0,Joe Wright,35.0,90.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,1113788.0,Idris Odutayo,37.0,90.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,363341.0,Drey Wright,51.0,90.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,1180165.0,Imari Samuels,59.0,90.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,1186512.0,Ryan Finnigan,73.0,90.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,923499.0,Callum Jones,75.0,80.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,923281.0,Ethan Hamilton,77.0,90.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,1417421.0,Ashley Hay,104.0,90.0,scotland,2026-12-26
+5794013,8284.0,Dundee FC,5-3-2,1363144.0,Joe Westley,106.0,84.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,1130329.0,Jacob Chapman,11.0,90.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,294863.0,Marcus Fraser,33.0,90.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,1293486.0,Richard King,35.0,90.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,1245746.0,Henry Fieldson,37.0,90.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,1076952.0,Calvin Ramsay,51.0,83.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,410359.0,Declan John,59.0,90.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,1324378.0,Fraser Taylor,73.0,69.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,684738.0,Alex Gogić,75.0,90.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,1709059.0,Paul Nsio,77.0,90.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,1473063.0,Ismeal Kabia,104.0,90.0,scotland,2026-12-26
+5794013,9800.0,St. Mirren,5-3-2,1184217.0,Jake Young,106.0,69.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,186891.0,Scott Bain,11.0,90.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,609712.0,Jack McMillan,32.0,90.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,1128622.0,Lewis Neilson,34.0,90.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,443988.0,Scott Tanser,36.0,90.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,1085811.0,Leon McCann,38.0,90.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,279854.0,Craig Sibbald,64.0,70.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,1415282.0,Deniss Meļņiks,66.0,90.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,967489.0,Ethan Ross,83.0,90.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,1287609.0,Finn Yeats,85.0,57.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,1469339.0,Owen Eames,87.0,70.0,scotland,2026-12-26
+5794014,8596.0,Falkirk,4-2-3-1,1610225.0,Jacob Murrell,115.0,90.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,627016.0,Jack Walton,11.0,90.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,1069828.0,Joshua Rawlins,32.0,82.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,1295678.0,Bert Esselink,34.0,90.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,1186459.0,Michael Forbes,36.0,90.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,1418669.0,Kevin Ciubotaru,38.0,90.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,1037128.0,Dylan Tait,64.0,90.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,1138592.0,Zidane Iqbal,66.0,68.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,1460327.0,Jesse Randall,83.0,90.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,1714783.0,Abdoulaye Yoro,85.0,75.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,1565859.0,Daniel Bennie,87.0,75.0,scotland,2026-12-26
+5794014,9938.0,Dundee United,4-2-3-1,1409171.0,Zachary Sapsford,115.0,90.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,1313606.0,Toby Steward,11.0,90.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,158818.0,Liam Smith,32.0,90.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,1101057.0,Cheick Diabate,34.0,90.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,626524.0,Božo Mikulić,36.0,80.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,1174845.0,Enes Alić,38.0,90.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,264837.0,Jason Holt,64.0,81.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,1389992.0,Taylor Steven,66.0,80.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,1137367.0,Joel Cotterill,83.0,87.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,1007733.0,Josh Campbell,85.0,90.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,1197002.0,Kai Fotheringham,87.0,90.0,scotland,2026-12-26
+5794017,8467.0,St. Johnstone,4-2-3-1,1783452.0,Josh Fowler,115.0,65.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,308237.0,Marius Müller,11.0,90.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,523758.0,Chris Cadden,32.0,90.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,938261.0,Kristers Tobers,34.0,69.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,1019234.0,Mats Knoester,36.0,72.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,981179.0,Nesta Guinness-Walker,38.0,90.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,237563.0,Stuart Armstrong,63.0,59.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,951805.0,Ante Palaversa,65.0,59.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,1234640.0,Alexander Briedl,67.0,90.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,815468.0,Hicham Mahou,85.0,90.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,1680176.0,Ayoub Mouloua,104.0,73.0,scotland,2026-12-26
+5794017,8485.0,Aberdeen,4-3-1-2,620134.0,Kevin Nisbet,106.0,90.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,862918.0,Nico Mantl,11.0,90.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,1557503.0,MJ Kamara,33.0,90.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,1683723.0,Cathal McCarthy,35.0,90.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,959609.0,Robbie Deas,37.0,90.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,846237.0,Jamie Brandon,72.0,72.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,490122.0,Aaron Tshibola,74.0,58.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,1215622.0,Michael Schjønning-Larsen,76.0,90.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,798596.0,Tom Lowery,78.0,90.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,1184206.0,Erik Ring,103.0,71.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,1113699.0,Joe Hugill,105.0,90.0,scotland,2026-12-26
+5794016,8597.0,Kilmarnock,3-4-3,448812.0,Greg Kiltie,107.0,84.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,1077684.0,Ivor Pandur,11.0,90.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,793905.0,Dujon Sterling,32.0,90.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,1469826.0,Olwethu Makhanya,34.0,90.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,1273270.0,Emmanuel Fernandez,36.0,90.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,1276501.0,Tuur Rommens,38.0,72.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,863869.0,Nicolas Raskin,64.0,90.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,1087658.0,Tochi Chukwuani,66.0,89.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,1388070.0,Badredine Bouanani,83.0,89.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,1684578.0,Min-Su Kim,85.0,73.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,1358598.0,Djeidi Gassama,87.0,90.0,scotland,2026-12-26
+5794016,8548.0,Rangers,4-2-3-1,1404384.0,Ryan Don Naderi,115.0,72.0,scotland,2026-12-26
+5794015,9860.0,Heart of Midlothian,4-2-3-1,957356.0,Beau Reus,11.0,90.0,scotland,2026-12-27
+5794015,9860.0,Heart of Midlothian,4-2-3-1,1509549.0,Jordi Altena,32.0,90.0,scotland,2026-12-27
+5794015,9860.0,Heart of Midlothian,4-2-3-1,962022.0,Malachi Fagan-Walcott,34.0,90.0,scotland,2026-12-27
+5794015,9860.0,Heart of Midlothian,4-2-3-1,766621.0,Jamie McCart,36.0,90.0,scotland,2026-12-27
+5794015,9860.0,Heart of Midlothian,4-2-3-1,837269.0,Christian Dahle Borchgrevink,38.0,90.0,scotland,2026-12-27
+5794015,9860.0,Heart of Midlothian,4-2-3-1,1578006.0,Laurent Mendy,64.0,90.0,scotland,2026-12-27
+5794015,9860.0,Heart of Midlothian,4-2-3-1,943802.0,Tómas Magnússon,66.0,58.0,scotland,2026-12-27
+5794015,9860.0,Heart of Midlothian,4-2-3-1,1787210.0,Sabah Kerjota,83.0,90.0,scotland,2026-12-27
+5794015,9860.0,Heart of Midlothian,4-2-3-1,1363019.0,Cláudio Braga,85.0,90.0,scotland,2026-12-27
+5794015,9860.0,Heart of Midlothian,4-2-3-1,1071400.0,Joshua McPake,87.0,81.0,scotland,2026-12-27
+5794015,9860.0,Heart of Midlothian,4-2-3-1,1635729.0,Pierre Landry Kaboré,115.0,59.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,632793.0,Raphael Sallinger,11.0,90.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,1052343.0,Josh Mulligan,32.0,90.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,1320446.0,Marko Ivezić,34.0,90.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,214619.0,Jordan Obita,36.0,90.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,1314353.0,Adam Mayor,38.0,90.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,1313557.0,Miguel Chaiwa,64.0,90.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,261306.0,Joe Newell,66.0,75.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,961984.0,Callum Wright,83.0,90.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,591987.0,Jamie McGrath,85.0,75.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,192782.0,Martin Boyle,87.0,90.0,scotland,2026-12-27
+5794015,10251.0,Hibernian,4-2-3-1,1459966.0,Owen Elding,115.0,90.0,scotland,2026-12-27
